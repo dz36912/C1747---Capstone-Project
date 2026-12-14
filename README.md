@@ -1,1 +1,1 @@
-# C1747 - Capstone-Project
+# C1747 - Capstone Project
