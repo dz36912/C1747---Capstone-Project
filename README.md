@@ -1,4 +1,6 @@
 ***C1747 - Capstone Project***
+
+
 **This project investigated the impact of TP53 loss on TOP2A expression in lung adenocarcinoma (LUAD) for normal tissues and TP53-mutants vs. wild-types.**
 
 The first notebook focused on cleaning up phenotype_data obtained from various sources- see the bottom of this README for full references. Running the initial code cell downloads all the data and code-check functions for the later steps, same applies to all the other notebooks in this repo. The first half of the notebook cleans raw phenotype data to a new dataframe with standardized cancer types and translated codes, no duplicates, and follow-up years instead of days and patient vital status (all de-identified beforehand). The second half describes the cohort. In this particular cohort, there are 574 samples with 514 unique patients, 213 of which are deceased- a mortality rate of around 37%. The mean follow-up years was 1.83, and the ratio of tumor to normal samples is 8.73- about 9 tumor samples per 1 normal sample.
